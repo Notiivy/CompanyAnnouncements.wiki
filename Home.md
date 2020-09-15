@@ -14,4 +14,4 @@ Send Announcement to Recipients
 
 An account is required at https://www.notiivy.com to be able to use the connector in Power Apps, Power Automate and Logic Apps.
 
-Connector documentation available at Microsoft Documentation - Notiivy
+Connector documentation available at [Microsoft Documentation - Notiivy](https://docs.microsoft.com/en-us/connectors/notiivybrowsernotif/)
