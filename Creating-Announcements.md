@@ -13,10 +13,9 @@ The Announcement contains two tabs, one for the content of the announcement, and
 ![](https://www.notiivy.com/img/wiki/new_announcement_1.png)
 ![](https://www.notiivy.com/img/wiki/new_announcement_2.png)
 
+
 > Publishing an Announcement
 
 If the Announcement is saved with status reason of 'Published' and 'Send Notiivy Notification' is Yes then a notification will be delivered to all registered recipients defined under the specific Recipient Category.
 
 ![](https://www.notiivy.com/img/wiki/Desktop.png)
-
-hhh
