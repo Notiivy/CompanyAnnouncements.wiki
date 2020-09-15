@@ -4,11 +4,11 @@ Notiivy uses a field to classify recipients known as Recipient Category. By sett
 
 The Dynamics 365 solution consists of the following components:
 
-****Entities
+**Entities**
 
 Announcement
 
-****Flows
+**Flows**
 
 Send Announcement to Recipients
 
